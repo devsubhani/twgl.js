@@ -6,7 +6,7 @@
   "scripts": {
     "test": "node node_modules/mocha/bin/mocha --recursive 'test/**/*-harness.js'",
     "pre-push": "grunt eslint",
-    "build": "grunt build",
+    "build": "node init && grunt build",
     "bumpminor": "grunt bumpminor",
     "bumpmajor": "grunt bumpmajor",
     "bumppatch": "grunt bumppatch",
