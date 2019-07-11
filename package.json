@@ -10,7 +10,7 @@
     "testts": "tsc --project test/src/ts/",
     "pre-push": "grunt eslint",
     "lint": "grunt eslint",
-    "build": "grunt build",
+    "build": "node init && grunt build",
     "buildts": "grunt buildts",
     "bumpminor": "grunt bumpminor",
     "bumpmajor": "grunt bumpmajor",
